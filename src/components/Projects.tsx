@@ -26,30 +26,6 @@ const projects: Project[] = [
     tech: ["React", "Tailwind CSS", "LocalStorage"],
     liveUrl: "https://layout-lab-five.vercel.app/",
     vercelUrl: "https://vercel.com",
-  },
-  {
-    title: "Crescent Connect",
-    description: "A modern platform designed to connect students and share academic resources in an organized way.",
-    image: "/crescent connect.png",
-    tech: ["React", "Tailwind CSS", "Motion"],
-    liveUrl: "https://vercel.com/abdul-kadar-imrans-projects/college-website",
-    vercelUrl: "https://vercel.com",
-  },
-  {
-    title: "T-Strike",
-    description: "An interactive typing game designed to improve speed and accuracy through challenges.",
-    image: "/T-stike.png",
-    tech: ["React", "Recharts", "Firebase"],
-    liveUrl: "https://t-strike.vercel.app/",
-    vercelUrl: "https://vercel.com",
-  },
-  {
-    title: "Layerly",
-    description: "A modern web application designed to organize and present layered content.",
-    image: "/Layerly App.png",
-    tech: ["React", "OpenWeather API", "Geolocation"],
-    liveUrl: "https://layerly-app.vercel.app/",
-    vercelUrl: "https://vercel.com",
   }
 ];
 
